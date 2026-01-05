@@ -1,0 +1,18 @@
+*
+*/
+
+# But include these
+!.gitignore
+!README.md
+!LICENSE
+
+# Include scripts directory and all R scripts
+!scripts/
+!scripts/*.R
+
+# Exclude renv library (large)
+renv.lock
+renv/library/
+renv/local/
+renv/staging/
+renv/python/
